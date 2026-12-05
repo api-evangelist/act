@@ -1,0 +1,179 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.act.com/pricing/
+sources:
+- https://www.act.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T120612
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed+licensed
+  method: page
+  read: '2026-10-28'
+  evidence: Choose Desktop to experience the security and control of an on-premises solution where you
+    deploy and manage the software.
+  managed_tier: Act! Advantage Standard
+published: true
+note: CRM pricing page with cloud per-user tiers, on-premises desktop subscription, and add-ons; API listed
+  only as an included feature, not priced separately.
+plan_count: 9
+currency: USD
+plans:
+- name: Act! Advantage Standard
+  price_text: $30 USD/user/mo (billed annually)
+  price: 30
+  currency: USD
+  period: month
+  unit: user
+  included_quota: Full-featured CRM & Mobile App; Basic Email Marketing (includes 2,500 sends/mo); 15
+    Gb Cloud Storage
+  overage: Additional Cloud Storage (per 5Gb) $4/mo; Additional Email Sends (Per 2500/mo) $15/mo
+- name: Act! Advantage Professional
+  price_text: $45 USD/user/mo (billed annually)
+  price: 45
+  currency: USD
+  period: month
+  unit: user
+  included_quota: Everything in Standard, plus Email Marketing Plus (includes 25,000 sends/mo), 25 Gb
+    Cloud Storage
+  overage: Additional Cloud Storage (per 5Gb) $4/mo; Additional Email Sends (Per 2500/mo) $15/mo
+- name: Act! Advantage Ultimate
+  price_text: $60 USD/user/mo (billed annually)
+  price: 60
+  currency: USD
+  period: month
+  unit: user
+  included_quota: Everything in Professional, plus Marketing Automation (includes 50,000 sends/mo), 35
+    Gb Cloud Storage
+  overage: Additional Cloud Storage (per 5Gb) $4/mo; Additional Email Sends (Per 2500/mo) $15/mo
+- name: Enterprise Engagement
+  price_text: Call for Details
+  period: none
+  included_quota: Private Hosting & Custom Deployment Options, Dedicated Project Manager, Custom Enterprise
+    Agreement
+- name: Act! Premium Desktop
+  price_text: $40 USD/user/mo (billed annually)
+  price: 40
+  currency: USD
+  period: month
+  unit: user
+  included_quota: On-premises solution you deploy and manage; networked & offline access
+- name: Act! Email Marketing Plus (add-on)
+  price_text: $79/mo/account
+  price: 79
+  currency: USD
+  period: month
+  unit: account
+  included_quota: 25,000 total sends
+- name: Act! Marketing Automation (add-on)
+  price_text: $199/mo/account
+  price: 199
+  currency: USD
+  period: month
+  unit: account
+  included_quota: 50,000 total sends (includes everything in Act! Email Marketing Plus)
+- name: Online Customer Portal / Project Management add-on
+  price_text: $100/month/account
+  price: 100
+  currency: USD
+  period: month
+  unit: account
+- name: Professional Services
+  price_text: $175/hr. Prepaid volume plans starting at $112.50/hr.
+  currency: USD
+  period: per-use
+  unit: hour
+rate_limit_statements:
+- 2,500 emails/mo to unlimited contacts
+- 25,000 emails/mo to unlimited contacts
+- 50,000 emails/mo to unlimited contacts
+- 250 scans/mo
+- 2,500 scans/mo
+- 5,000 scans/mo
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - metered
+  - seat
+  units:
+  - compute
+  - object
+  - seat
+  plans:
+  - name: Act! Advantage Standard
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Act! Advantage Professional
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Act! Advantage Ultimate
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise Engagement
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Act! Premium Desktop
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Act! Email Marketing Plus (add-on)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - object
+    periods:
+    - month
+  - name: Act! Marketing Automation (add-on)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - object
+    periods:
+    - month
+  - name: Online Customer Portal / Project Management add-on
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - object
+    periods:
+    - month
+  - name: Professional Services
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - other
